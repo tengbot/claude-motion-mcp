@@ -1,0 +1,51 @@
+{
+  "name": "@nene-video/claude-motion-mcp",
+  "version": "1.0.0",
+  "description": "Claude Motion MCP — zero-dependency stdio/CLI bridge for NENE Video 4K 60fps code-rendered motion graphics (MP4 & Alpha WebM), No Login, No Sub.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://nene.video/claude-motion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tengbot/claude-motion-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tengbot/claude-motion-mcp/issues"
+  },
+  "keywords": [
+    "claude-motion",
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "claude-desktop",
+    "cursor-mcp",
+    "motion-graphics",
+    "code-to-video",
+    "remotion-alternative",
+    "4k-60fps-mp4",
+    "alpha-webm",
+    "nene-video"
+  ],
+  "bin": {
+    "claude-motion-mcp": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/bridge.test.mjs",
+    "check": "node ./bin/cli.mjs --check"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
