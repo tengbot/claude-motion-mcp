@@ -7,15 +7,17 @@ Turn URLs, CSV data, or up to 4 UI screenshots into crisp **4K (2160p) / 1080p 6
 
 ---
 
-## Why Use This MCP Bridge?
+## Local Code-Video Stacks vs. Zero-Install Browser NENE Claude Motion
 
-| Workflow | Setup Overhead | Output Spec | Entry Friction | Pricing Model |
+| Workflow | Local Setup & Dependencies | Output Spec | Iteration & Edit Cost | Entry Friction & Pricing |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Claude Motion (NENE Video)](https://nene.video/claude-motion)** | Zero local FFmpeg / Playwright; Remote MCP (`https://mcp.nene.video/mcp`) or `stdio` bridge | **4K (2160p) & 1080p 60fps MP4** + transparent **VP9 Alpha WebM**; zero text hallucination | **No Login · No Card · No Sub** (free browser previews & free MCP tools) | One-time non-expiring packs (`$9.90` / `$49.90`, optional `$19.90/mo` Pro) + **0-credit Remix Free Quick Edit** |
-| **Remotion** | Local React + Node + Chromium + FFmpeg repo | Programmatic React MP4/WebM | Local dev setup | Open-source self-host or cloud rendering |
-| **Motion Canvas** | Local TypeScript + Vite project | Frame-by-frame canvas export | Local dev setup | Open-source self-host |
+| **[NENE Video Claude Motion](https://nene.video/claude-motion)** | **Zero local install** — browser Canvas 2D studio + public Remote MCP (`https://mcp.nene.video/mcp`) or `stdio` bridge | **4K (2160p) & 1080p 60fps MP4** + transparent **VP9 Alpha WebM**; deterministic text/CSV/hex fidelity | **`0 credits` Remix Free & local Quick Edit** (copy, brand hex, CSV rows, `0.75x–1.5x` speed, Alpha toggle) | **No Login · No Card · No Sub** for previews & MCP tools; non-expiring one-time packs (`$9.90` / `$49.90`, opt. `$19.90/mo`) |
+| **Local Remotion + Claude Code** | Local React + Node.js + headless Chromium + FFmpeg repo | Programmatic React MP4 / WebM / ProRes | Edit TSX + local re-render + agent token retries | Open-source self-host (commercial license at scale) or cloud Lambda compute |
+| **Local HyperFrames** | Local CLI + HTML/CSS/JS project + headless Chromium + FFmpeg | High-fps HTML-to-MP4 / WebM | Edit local HTML/timeline + re-render | Open-source local CLI + local CPU/GPU time |
+| **Local Vibe Motion Skills (`vibe-motion/skills` & DIY repos)** | Clone multiple GitHub repos, install skill bundles & local renderers | Varies by skill repo (Remotion / HTML / FFmpeg scripts) | Maintain local repo, prompts, and render scripts | Free OSS code + local setup & API/token costs |
+| **Local Motion Canvas** | Local TypeScript + Vite + FFmpeg project | Frame-by-frame canvas MP4 / image sequence | Edit TypeScript scenes + local export | MIT open-source + local dev setup |
 
-**Honest trade-off:** Built for founders, developers, and marketers shipping launch videos, UI feature animations, and data charts fast without managing headless browser containers. If you run a 10,000-video nightly CI monorepo with custom React components, self-hosting Remotion or Motion Canvas remains the better fit.
+**Honest trade-off:** Built for founders, developers, and marketers who want to open a browser (or call Remote MCP from Claude Code / Cursor) and ship 4K 60fps launch reels, UI callouts, and CSV charts in 30 seconds without installing 10+ local GitHub repos, Chromium, or FFmpeg. If you run a 10,000-video nightly CI monorepo with custom React/TypeScript components, self-hosting Remotion, HyperFrames, or Motion Canvas remains the better fit.
 
 ---
 
