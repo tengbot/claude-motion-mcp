@@ -1,7 +1,7 @@
 {
   "name": "@nene-video/claude-motion-mcp",
   "version": "1.0.0",
-  "description": "Claude Motion MCP — zero-dependency stdio/CLI bridge for NENE Video 4K 60fps code-rendered motion graphics powered by Claude Opus 5.6 (MP4 & Alpha WebM), No Login, No Sub.",
+  "description": "Claude Motion MCP — zero-dependency stdio/CLI bridge for NENE Video 4K 60fps code-rendered motion graphics powered by Claude Opus + Gemini 4 Neon (MP4 & Alpha WebM), No Login, No Sub.",
   "license": "MIT",
   "type": "module",
   "homepage": "https://nene.video/claude-motion",
@@ -14,7 +14,7 @@
   },
   "keywords": [
     "claude-motion",
-    "claude-opus-5-6",
+    "claude-opus",
     "mcp",
     "model-context-protocol",
     "claude-code",

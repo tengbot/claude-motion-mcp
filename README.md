@@ -1,9 +1,9 @@
 # `@nene-video/claude-motion-mcp`
 
-> **[Claude Motion — 4K 60fps Code Motion Graphics Maker (Claude Opus 5.6), No Login, No Sub](https://nene.video/claude-motion)**  
+> **[Claude Motion — 4K 60fps Code Motion Graphics Maker (Claude Opus + Gemini 4 Neon), No Login, No Sub](https://nene.video/claude-motion)**  
 > Official zero-dependency `stdio` / CLI bridge and configuration kit for the zero-API-key **NENE Video Remote MCP** (`https://mcp.nene.video/mcp`).
 
-Turn URLs, CSV data, or up to 4 UI screenshots into crisp **4K (2160p) / 1080p 60fps MP4** or transparent **VP9 Alpha WebM** motion graphics with **Claude Opus 5.6** directly from **Claude Code**, **Claude Desktop**, or **Cursor** — without maintaining a local Node + Playwright + FFmpeg rendering pipeline.
+Turn URLs, CSV data, or up to 4 UI screenshots into crisp **4K (2160p) / 1080p 60fps MP4** or transparent **VP9 Alpha WebM** motion graphics with **Claude Opus + Gemini 4 Neon** directly from **Claude Code**, **Claude Desktop**, or **Cursor** — without maintaining a local Node + Playwright + FFmpeg rendering pipeline.
 
 ---
 
@@ -76,7 +76,7 @@ npx -y @nene-video/claude-motion-mcp --check
 
 ## Core Capabilities
 
-- **4K (2160p) & 1080p 60fps Code-Rendered Motion Graphics (Claude Opus 5.6)**: Crisp vector typography, layout-safe grids, and smooth deterministic easing powered by Claude Opus 5.6 without pixel-diffusion text garbling.
+- **4K (2160p) & 1080p 60fps Code-Rendered Motion Graphics (Claude Opus + Gemini 4 Neon)**: Crisp vector typography, layout-safe grids, and smooth deterministic easing without pixel-diffusion text garbling.
 - **Transparent Alpha WebM + MP4 Export**: Export overlays ready to drop into DaVinci Resolve, CapCut, Premiere, or web hero sections.
 - **0-Credit Remix Free Quick Edit**: Edit copy, hex brand colors, and CSV table values locally right in the browser after generation without re-spending credits.
 - **No Subscription Lock-In**: Start with free browser previews and free MCP tools (**No Login · No Card · No Sub**), then use non-expiring one-time packs (`$9.90` / `$49.90`) or optional `$19.90/mo` Pro only when exporting production renders.
